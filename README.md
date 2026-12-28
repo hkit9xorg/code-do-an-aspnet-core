@@ -56,3 +56,7 @@ Xem [dịch vụ sửa code vibe code](https://hotrolaptrinh.github.io/dich-vu-s
 - [Đồ án CNTT](https://hotrolaptrinh.github.io/do-an-cntt/) - chọn đề tài, viết báo cáo và chuẩn bị bảo vệ.
 - [Tất cả source code đang bán](https://hotrolaptrinh.github.io/products/)
 - [Hỗ Trợ Lập Trình trên GitHub](https://github.com/hkit9xorg) - các nhóm code đồ án theo công nghệ và ngách đề tài.
+
+## Code mẫu minh họa
+
+Thư mục [`examples/`](examples/) chứa code mẫu C# (ASP.NET Core) minh họa cấu trúc một đồ án quản lý: model/entity, controller, service/repository, route và đăng nhập ở mức khung. Đây là code mẫu để tham khảo cách tổ chức thư mục và đặt tên, không phải source đầy đủ của sản phẩm. Bản đầy đủ kèm báo cáo Word, slide, sơ đồ và hướng dẫn cài đặt xem ở bảng sản phẩm phía trên hoặc tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/).
